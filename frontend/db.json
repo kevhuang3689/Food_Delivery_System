@@ -1,0 +1,194 @@
+{
+  "restaurants": [
+    {
+      "id": 1,
+      "name": "Curry Up Now",
+      "cuisine": "Indian",
+      "rating": 4.4
+    },
+    {
+      "id": 2,
+      "name": "Olive Garden",
+      "cuisine": "Italian",
+      "rating": 4.2
+    },
+    {
+      "id": 3,
+      "name": "Chipotle",
+      "cuisine": "Mexican",
+      "rating": 4.0
+    },
+    {
+      "id": 4,
+      "name": "Panda Express",
+      "cuisine": "Chinese",
+      "rating": 3.7
+    },
+    {
+      "id": 5,
+      "name": "In-N-Out Burger",
+      "cuisine": "American",
+      "rating": 4.7
+    },
+    {
+      "id": 6,
+      "name": "Benihana",
+      "cuisine": "Japanese",
+      "rating": 4.5
+    }
+  ],
+  "dishes": [
+    {
+      "id": 1,
+      "restaurantId": 1,
+      "name": "Samosas",
+      "category": "Starter",
+      "price": 6.99,
+      "veg": true
+    },
+    {
+      "id": 2,
+      "restaurantId": 1,
+      "name": "Tikka Masala Burrito",
+      "category": "Main",
+      "price": 13.99,
+      "veg": false
+    },
+    {
+      "id": 3,
+      "restaurantId": 1,
+      "name": "Gulab Jamun",
+      "category": "Dessert",
+      "price": 4.99,
+      "veg": true
+    },
+    {
+      "id": 4,
+      "restaurantId": 2,
+      "name": "Breadsticks",
+      "category": "Starter",
+      "price": 4.99,
+      "veg": true
+    },
+    {
+      "id": 5,
+      "restaurantId": 2,
+      "name": "Chicken Parmigiana",
+      "category": "Main",
+      "price": 20.99,
+      "veg": false
+    },
+    {
+      "id": 6,
+      "restaurantId": 2,
+      "name": "Tiramisu",
+      "category": "Dessert",
+      "price": 9.49,
+      "veg": true
+    },
+    {
+      "id": 7,
+      "restaurantId": 3,
+      "name": "Chips and Guacamole",
+      "category": "Starter",
+      "price": 5.49,
+      "veg": true
+    },
+    {
+      "id": 8,
+      "restaurantId": 3,
+      "name": "Chicken Burrito",
+      "category": "Main",
+      "price": 10.99,
+      "veg": false
+    },
+    {
+      "id": 9,
+      "restaurantId": 3,
+      "name": "Sofritas Bowl",
+      "category": "Main",
+      "price": 10.49,
+      "veg": true
+    },
+    {
+      "id": 10,
+      "restaurantId": 4,
+      "name": "Cream Cheese Rangoon",
+      "category": "Starter",
+      "price": 2.99,
+      "veg": true
+    },
+    {
+      "id": 11,
+      "restaurantId": 4,
+      "name": "Orange Chicken",
+      "category": "Main",
+      "price": 9.99,
+      "veg": false
+    },
+    {
+      "id": 12,
+      "restaurantId": 4,
+      "name": "Broccoli Beef",
+      "category": "Main",
+      "price": 9.99,
+      "veg": false
+    },
+    {
+      "id": 13,
+      "restaurantId": 5,
+      "name": "French Fries",
+      "category": "Starter",
+      "price": 2.49,
+      "veg": true
+    },
+    {
+      "id": 14,
+      "restaurantId": 5,
+      "name": "Double-Double",
+      "category": "Main",
+      "price": 5.99,
+      "veg": false
+    },
+    {
+      "id": 15,
+      "restaurantId": 5,
+      "name": "Vanilla Shake",
+      "category": "Dessert",
+      "price": 3.29,
+      "veg": true
+    },
+    {
+      "id": 16,
+      "restaurantId": 6,
+      "name": "Edamame",
+      "category": "Starter",
+      "price": 6.99,
+      "veg": true
+    },
+    {
+      "id": 17,
+      "restaurantId": 6,
+      "name": "Hibachi Chicken",
+      "category": "Main",
+      "price": 26.99,
+      "veg": false
+    },
+    {
+      "id": 18,
+      "restaurantId": 6,
+      "name": "Spicy Tuna Roll",
+      "category": "Main",
+      "price": 12.99,
+      "veg": false
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "test123"
+    }
+  ]
+}
