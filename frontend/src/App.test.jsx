@@ -1,9 +1,13 @@
-import React from 'react';
 import { render, screen } from '@testing-library/react';
 import App from './App';
 
-test('renders learn react link', () => {
+test('redirects / to the restaurants page', async () => {
+  global.fetch = jest.fn().mockResolvedValue({ ok: true, json: async () => [] });
+
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+
+  expect(
+    await screen.findByRole('heading', { name: 'Restaurants' })
+  ).toBeInTheDocument();
+  expect(window.location.pathname).toBe('/restaurants');
 });
