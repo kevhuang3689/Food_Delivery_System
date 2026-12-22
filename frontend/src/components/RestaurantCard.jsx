@@ -1,4 +1,4 @@
-function RestaurantCard(props: { name: string; cuisine: string; rating: number }) {
+function RestaurantCard(props) {
   return (
     <div>
       <h2>{props.name}</h2>
