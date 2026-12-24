@@ -83,7 +83,7 @@
       "category": "Main",
       "price": 20.99,
       "veg": false,
-      "image": "images/dishes/chicken-parmigiana.jpg" 
+      "image": "/images/dishes/chicken-parmigiana.jpg" 
     },
     {
       "id": 6,
