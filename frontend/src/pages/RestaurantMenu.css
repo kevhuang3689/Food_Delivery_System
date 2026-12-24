@@ -1,0 +1,40 @@
+.menu-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.menu-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 16px 0;
+}
+
+.menu-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.menu-item h2 {
+  font-size: 1.1rem;
+}
+
+.menu-message {
+  text-align: center;
+  padding: 24px;
+}
