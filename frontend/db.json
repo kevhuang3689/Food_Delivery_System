@@ -44,7 +44,8 @@
       "name": "Samosas",
       "category": "Starter",
       "price": 6.99,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/samosas.jpg"
     },
     {
       "id": 2,
@@ -52,7 +53,8 @@
       "name": "Tikka Masala Burrito",
       "category": "Main",
       "price": 13.99,
-      "veg": false
+      "veg": false,
+      "image": "/images/dishes/tikka-masala-burrito.jpg"
     },
     {
       "id": 3,
@@ -60,7 +62,10 @@
       "name": "Gulab Jamun",
       "category": "Dessert",
       "price": 4.99,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/Gulab-Jamun.jpg"
+      
+
     },
     {
       "id": 4,
@@ -68,7 +73,8 @@
       "name": "Breadsticks",
       "category": "Starter",
       "price": 4.99,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/Olive-Garden-Breadsticks.jpg"
     },
     {
       "id": 5,
@@ -76,7 +82,8 @@
       "name": "Chicken Parmigiana",
       "category": "Main",
       "price": 20.99,
-      "veg": false
+      "veg": false,
+      "image": "images/dishes/chicken-parmigiana.jpg" 
     },
     {
       "id": 6,
@@ -84,7 +91,8 @@
       "name": "Tiramisu",
       "category": "Dessert",
       "price": 9.49,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/tiramisu.jpg"
     },
     {
       "id": 7,
@@ -92,7 +100,8 @@
       "name": "Chips and Guacamole",
       "category": "Starter",
       "price": 5.49,
-      "veg": true
+      "veg": true, 
+      "image": "/images/dishes/Chips-and-Guacamole.jpg"
     },
     {
       "id": 8,
@@ -100,7 +109,8 @@
       "name": "Chicken Burrito",
       "category": "Main",
       "price": 10.99,
-      "veg": false
+      "veg": false,
+      "image": "/images/dishes/chicken-burrito.jpg"
     },
     {
       "id": 9,
@@ -108,7 +118,8 @@
       "name": "Sofritas Bowl",
       "category": "Main",
       "price": 10.49,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/sofritas-bowl.jpg"
     },
     {
       "id": 10,
@@ -116,7 +127,8 @@
       "name": "Cream Cheese Rangoon",
       "category": "Starter",
       "price": 2.99,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/cream-cheese-rangoon.jpg"
     },
     {
       "id": 11,
@@ -124,7 +136,8 @@
       "name": "Orange Chicken",
       "category": "Main",
       "price": 9.99,
-      "veg": false
+      "veg": false,
+      "image": "/images/dishes/orange-chicken.jpg"
     },
     {
       "id": 12,
@@ -132,7 +145,8 @@
       "name": "Broccoli Beef",
       "category": "Main",
       "price": 9.99,
-      "veg": false
+      "veg": false,
+      "image": "/images/dishes/Beef-and-Broccoli.jpg"
     },
     {
       "id": 13,
@@ -140,7 +154,8 @@
       "name": "French Fries",
       "category": "Starter",
       "price": 2.49,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/french-fries.jpg"
     },
     {
       "id": 14,
@@ -148,7 +163,8 @@
       "name": "Double-Double",
       "category": "Main",
       "price": 5.99,
-      "veg": false
+      "veg": false,
+      "image": "/images/dishes/double-double.jpg"
     },
     {
       "id": 15,
@@ -156,7 +172,8 @@
       "name": "Vanilla Shake",
       "category": "Dessert",
       "price": 3.29,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/vanilla-shake.jpg"
     },
     {
       "id": 16,
@@ -164,7 +181,8 @@
       "name": "Edamame",
       "category": "Starter",
       "price": 6.99,
-      "veg": true
+      "veg": true,
+      "image": "/images/dishes/edamame.jpg"
     },
     {
       "id": 17,
@@ -172,7 +190,8 @@
       "name": "Hibachi Chicken",
       "category": "Main",
       "price": 26.99,
-      "veg": false
+      "veg": false,
+      "image": "/images/dishes/hibachi-chicken.jpg"
     },
     {
       "id": 18,
@@ -180,7 +199,8 @@
       "name": "Spicy Tuna Roll",
       "category": "Main",
       "price": 12.99,
-      "veg": false
+      "veg": false,
+      "image": "/images/dishes/spicy-tuna-roll.jpg"
     }
   ],
   "users": [
