@@ -93,7 +93,9 @@ function RestaurantMenu() {
             <li key={dish.id} className="menu-item">
               <div>
                 <h2>
-                  <Link to={`/dishes/${dish.id}`}>{dish.name}</Link>
+                  <Link to={`/dishes/${id}/${dish.id}`}>
+                    {dish.name}
+                  </Link>
                 </h2>
                 <p>
                   {dish.category} · {dish.veg ? 'Veg' : 'Non-veg'}
