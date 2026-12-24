@@ -1,10 +1,12 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
 
-import Navbar from "./components/Navbar";
+import Navbar from './components/Navbar';
+import ProtectedRoute from './components/ProtectedRoute';
+
 import Restaurants from './pages/Restaurants';
-import Login from "./pages/Login";
-import ProtectedRoute from "./components/ProtectedRoute";
-import DishDetails from "./pages/DishDetails/DishDetails";
+import RestaurantMenu from './pages/RestaurantMenu';
+import Login from './pages/Login';
+import DishDetails from './pages/DishDetails/DishDetails';
 
 function App() {
   return (
@@ -18,44 +20,26 @@ function App() {
           element={<Navigate to="/restaurants" replace />}
         />
 
+        {/* Public routes */}
+        <Route path="/restaurants" element={<Restaurants />} />
+        <Route path="/restaurants/:id" element={<RestaurantMenu />} />
+        <Route path="/login" element={<Login />} />
         <Route
-          path="/restaurants"
-          element={<Restaurants />}
-        />
-
-        <Route
-          path="/login"
-          element={<Login />}
+          path="/dishes/:restaurantId/:dishId"
+          element={<DishDetails />}
         />
 
         {/* Protected routes */}
         <Route element={<ProtectedRoute />}>
           <Route
             path="/cart"
-            element={
-              <div>
-                <h2>Cart Page - Coming Soon</h2>
-              </div>
-            }
+            element={<h2>Cart Page - Coming Soon</h2>}
           />
-
           <Route
             path="/checkout"
-            element={
-              <div>
-                <h2>Checkout Page - Coming Soon</h2>
-              </div>
-            }
+            element={<h2>Checkout Page - Coming Soon</h2>}
           />
         </Route>
-
-        {/* Teammates can add additional routes here */}
-        {/* "replace" keeps the redirect out of the browser's Back history */}
-        <Route path="/" element={<Navigate to="/restaurants" replace />} />
-        <Route path="/restaurants" element={<Restaurants />} />
-        {/* Teammates: add your routes here, e.g. /restaurants/:id */}
-        <Route path="/dishes/:restaurantId/:dishId" element={<DishDetails />} />
-
       </Routes>
     </>
   );
